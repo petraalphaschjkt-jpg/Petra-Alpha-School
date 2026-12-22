@@ -121,7 +121,7 @@ var HERO = { video: "media/hero-v4.mp4", videoHP: "media/hero-v4-hp.mp4", poster
 /* 5) DATA SEKOLAH (tampil di Profil & Why Petra) */
 var SEKOLAH = {
   berdiri: "1985",
-  akreditasi: "A", akreditasiJenjang: "SD & SMA",
+  akreditasi: "A", akreditasiJenjang: "TK, SD & SMA",
   npsn: [["SD Petra", "20109068"], ["SMA Petra", "20104430"]],
   portalOrangTua: "https://petra-alpha-school-1.onrender.com/"   // link Portal Petra (murid, guru, orang tua, admin)
 };
