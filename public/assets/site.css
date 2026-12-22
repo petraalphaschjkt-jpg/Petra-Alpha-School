@@ -455,9 +455,9 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding
 
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .tri-card{position:relative;overflow:hidden;border-radius:28px;padding:30px 28px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;text-decoration:none;color:#fff;isolation:isolate;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease;box-shadow:0 20px 40px -24px rgba(42,36,32,.6)}
-.tri-card:nth-child(1){background:linear-gradient(150deg,#1B2B58,#1C2F29)}
+.tri-card:nth-child(1){background:linear-gradient(150deg,#2D5A4C,#1C2F29)}
 .tri-card:nth-child(2){background:linear-gradient(150deg,#6FA08C,#2D5A4C)}
-.tri-card:nth-child(3){background:linear-gradient(150deg,#E09A70,#E8455A)}
+.tri-card:nth-child(3){background:linear-gradient(150deg,#A97B52,#6E472A)}
 .tri-card:hover{transform:translateY(-8px) rotate(-.4deg)}
 .tri-word{position:absolute;top:18px;left:24px;font-family:var(--display);font-weight:800;font-size:clamp(3rem,6vw,4.4rem);letter-spacing:-.04em;line-height:1;opacity:.95}
 .tri-word[lang="zh"]{font-family:var(--han)}
@@ -1021,7 +1021,7 @@ body{background:transparent}
 .bg-life{background:linear-gradient(180deg,transparent,color-mix(in srgb,#B9805A 8%,transparent))}
 
 /* ===== opening splash ===== */
-#splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#1d2f63 0%,#1C2F29 58%,#12201C 100%);color:#fff;transition:opacity .7s ease,visibility .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);animation:splashFailsafe .7s ease 3.6s forwards}
+#splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#2D5A4C 0%,#1C2F29 58%,#12201C 100%);color:#fff;transition:opacity .7s ease,visibility .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);animation:splashFailsafe .7s ease 3.6s forwards}
 @property --hole{syntax:'<percentage>';inherits:false;initial-value:0%}
 #splash{--hole:0%;-webkit-mask-image:radial-gradient(circle at 50% 44%,transparent calc(var(--hole) - 9%),#000 var(--hole));mask-image:radial-gradient(circle at 50% 44%,transparent calc(var(--hole) - 9%),#000 var(--hole))}
 #splash.out{animation:spIris 1.25s cubic-bezier(.7,0,.2,1) .18s forwards;transition:visibility 0s linear 1.45s;visibility:hidden}
@@ -1276,3 +1276,17 @@ html.no-splash #splash{display:none}
 .acta .cta{display:flex;gap:10px;flex-wrap:wrap}.acta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
 @media (max-width:900px){.agrid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.agrid{grid-template-columns:1fr}.acard{grid-template-rows:170px 1fr}.atab table{min-width:0;font-size:.86rem}.atab th,.atab td{padding:10px 12px}.aprose{font-size:1rem}}
+
+/* ===== video tegak di beranda (22 Des 2026) ===== */
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.reel{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:24px;overflow:hidden;cursor:pointer;background:var(--night);box-shadow:var(--shadow-lg);font:inherit;color:#fff;text-align:left;transition:transform .3s ease}
+.reel:hover{transform:translateY(-6px)}
+.reel:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel-t{position:absolute;left:0;right:0;bottom:0;padding:16px;display:flex;align-items:center;gap:12px;background:#1F4237}
+.reel-t i{flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:#2D5A4C;display:grid;place-items:center;font-style:normal;font-size:.95rem;padding-left:3px}
+.reel-t b{font-size:.98rem;line-height:1.25}
+@media (max-width:860px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}.reel{flex:0 0 68%;scroll-snap-align:start}}
+.hx-clean::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(18,32,28,.78) 0%,rgba(18,32,28,.5) 38%,rgba(18,32,28,0) 68%),linear-gradient(0deg,rgba(18,32,28,.55) 0%,rgba(18,32,28,0) 45%)}
+@media (max-width:860px){.hx-clean::before{background:linear-gradient(0deg,rgba(18,32,28,.86) 0%,rgba(18,32,28,.62) 55%,rgba(18,32,28,.15) 100%)}
+.lpanel{min-height:330px}.lpanel.has-img::after{background:linear-gradient(to top,rgba(18,32,28,.94) 0%,rgba(18,32,28,.7) 38%,rgba(18,32,28,0) 68%)}}
