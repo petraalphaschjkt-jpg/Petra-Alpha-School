@@ -5,7 +5,7 @@ P=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public')
 v=lambda f:hashlib.md5(open(f'{P}/assets/{f}','rb').read()).hexdigest()[:10]
 VJ,VC=v('app.js'),v('site.css')
 SKIP={'biaya','pop-up-class','karier','pendaftaran','kunjungan'}   # isinya dari Google Sheet, jangan dibekukan
-fs=sorted(glob.glob(P+'/*.html')+glob.glob(P+'/id/*.html')+[f for d in ('artikel','id/artikel') for f in glob.glob(f'{P}/{d}/pendaftaran-2027-2028-dibuka.html')])
+fs=sorted(glob.glob(P+'/*.html')+glob.glob(P+'/id/*.html')+[f for d in ('artikel','id/artikel') for f in glob.glob(f'{P}/{d}/pendaftaran-2027-2028-dibuka.html')+glob.glob(f'{P}/{d}/classmeet-2026*.html')])
 errs=[]
 with sync_playwright() as pw:
     b=pw.chromium.launch(executable_path='/usr/bin/google-chrome');g=b.new_page(viewport={'width':1280,'height':900});g.on('pageerror',lambda e:errs.append(str(e)))
